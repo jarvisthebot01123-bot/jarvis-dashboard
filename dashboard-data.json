@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:14:54.797901Z",
+  "generated_at": "2026-12-03T14:34:45.474900Z",
   "halt_trading": false,
   "halt_reason": null,
   "account": {
@@ -239,50 +239,50 @@
   "live_ready": false,
   "data_freshness": {
     "congress": {
-      "age": "3814.6h ago",
+      "age": "3842.9h ago",
       "status": "stale",
       "count": 50
     },
     "news": {
-      "age": "29.7h ago",
+      "age": "26.2h ago",
       "status": "stale",
       "count": 30
     },
     "market_context": {
-      "age": "31m ago",
+      "age": "29m ago",
       "status": "fresh"
     },
     "economic_calendar": {
-      "age": "58m ago",
+      "age": "54m ago",
       "status": "fresh"
     },
     "insider_trades": {
-      "age": "8m ago",
+      "age": "6m ago",
       "status": "fresh",
       "count": 0
     }
   },
   "fear_greed": {
-    "score": 30.8,
+    "score": 35.1,
     "rating": "fear"
   },
   "macro_blackout_today": false,
-  "macro_blackout_reason": null,
+  "macro_blackout_reason": "NFP (tomorrow)",
   "upcoming_macro_events": [
     {
       "event": "NFP",
       "date": "2026-12-04",
-      "days_away": 2
+      "days_away": 1
     },
     {
       "event": "FOMC Statement",
       "date": "2026-12-09",
-      "days_away": 7
+      "days_away": 6
     },
     {
       "event": "CPI",
       "date": "2026-12-10",
-      "days_away": 8
+      "days_away": 7
     }
   ],
   "last_routine": {
