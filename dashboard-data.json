@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:26:51.651784Z",
+  "generated_at": "2026-12-18T23:22:39.573199Z",
   "halt_trading": false,
   "halt_reason": null,
   "account": {
@@ -239,31 +239,31 @@
   "live_ready": false,
   "data_freshness": {
     "congress": {
-      "age": "4205.8h ago",
+      "age": "4211.7h ago",
       "status": "stale",
       "count": 50
     },
     "news": {
-      "age": "18.8h ago",
-      "status": "stale",
+      "age": "42m ago",
+      "status": "fresh",
       "count": 30
     },
     "market_context": {
-      "age": "22m ago",
+      "age": "2.4h ago",
       "status": "fresh"
     },
     "economic_calendar": {
-      "age": "34m ago",
+      "age": "1.7h ago",
       "status": "fresh"
     },
     "insider_trades": {
-      "age": "3m ago",
+      "age": "44m ago",
       "status": "fresh",
       "count": 0
     }
   },
   "fear_greed": {
-    "score": 40.7,
+    "score": 40.5,
     "rating": "fear"
   },
   "macro_blackout_today": false,
